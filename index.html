@@ -24,3 +24,4 @@ for(const c of courses){$('course').insertAdjacentHTML('beforeend',`<option>${c}
 
 
 
+<script>['course','target'].forEach(id=>{const select=document.getElementById(id);if(![...select.options].some(o=>o.value==='ENGMEC'))select.insertAdjacentHTML('beforeend','<option value="ENGMEC">ENGMEC</option>')});render();</script>
